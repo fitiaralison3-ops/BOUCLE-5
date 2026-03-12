@@ -1,0 +1,18 @@
+sanstitre  -  12.03.2026
+
+******************************************
+
+******************************************
+
+1   FONCTIONS_UTILISEES
+2   VARIABLES
+3     x EST_DU_TYPE NOMBRE
+4     y EST_DU_TYPE NOMBRE
+5   DEBUT_ALGORITHME
+6     x PREND_LA_VALEUR 0
+7     POUR y ALLANT_DE 0 A 100
+8       DEBUT_POUR
+9       x PREND_LA_VALEUR y*10
+10      AFFICHER x
+11      FIN_POUR
+12  FIN_ALGORITHME
